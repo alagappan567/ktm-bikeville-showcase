@@ -6,8 +6,7 @@
 
 ### Scrolling is walking in.
 
-A one-page 3D motorcycle showroom. You walk in through a film, five bikes ride in and park in front of you,<br>
-you set one up, stroll through a gallery, and leave past a bike that lifts its front wheel.
+A one-page 3D motorcycle showroom. You walk in through a film, five bikes ride in and park in front of you, you set one up, stroll through a gallery, and leave past a bike that lifts its front wheel.
 
 **[Prompts](prompts.md)** &nbsp;·&nbsp; **[Pseudocode](pseudocode.md)** &nbsp;·&nbsp; **[How we made it](how-we-made.md)** &nbsp;·&nbsp; **[Screenshots](screenshots)**
 
@@ -19,12 +18,12 @@ you set one up, stroll through a gallery, and leave past a bike that lifts its f
 
 ## What is in here
 
-| | File | What you get |
-|:---:|---|---|
-| 🧩 | **[prompts.md](prompts.md)** | 28 prompts for an AI coding agent, one for each section, in the order to paste them |
-| ⚙️ | **[pseudocode.md](pseudocode.md)** | The logic behind 25 moving parts, in plain steps |
-| 📖 | **[how-we-made.md](how-we-made.md)** | The whole story: decisions, design, pictures, speed, phones, testing |
-| 🖼️ | **[screenshots](screenshots)** | All 12 screens in full size |
+| File | What you get |
+|---|---|
+| 🧩 **[prompts.md](prompts.md)** | 28 prompts for an AI coding agent, one for each section, in the order to paste them |
+| ⚙️ **[pseudocode.md](pseudocode.md)** | The logic behind 25 moving parts, in plain steps |
+| 📖 **[how-we-made.md](how-we-made.md)** | The whole story: decisions, design, pictures, speed, phones, testing |
+| 🖼️ **[screenshots](screenshots)** | All 12 screens in full size |
 
 > **The source code is private and is not in this repo.** Everything here is for building your own version.
 
@@ -32,27 +31,24 @@ you set one up, stroll through a gallery, and leave past a bike that lifts its f
 
 ## The page in one scroll
 
-```mermaid
-flowchart LR
-    A[Logo film] --> B[Walk into<br>the showroom] --> C[Five bikes<br>ride in] --> D[Configure<br>one]
-    D --> E[Riders<br>gallery] --> F[Five<br>leaning doors] --> G[Bike comes<br>apart]
-    G --> H[Rider<br>reels] --> I[Buy<br>or sell] --> J[The last<br>ride]
-    classDef ink fill:#151517,stroke:#ff6600,stroke-width:1px,color:#f7f5f2
-    classDef hot fill:#ff6600,stroke:#ff6600,color:#0b0b0c
-    class A,B,E,F,G,H,I ink
-    class C,D,J hot
-```
+<div align="center">
+
+**Logo film** &nbsp;→&nbsp; **Walk into the showroom** &nbsp;→&nbsp; **Five bikes ride in** &nbsp;→&nbsp; **Configure one** &nbsp;→&nbsp; **Riders gallery** &nbsp;→&nbsp; **Five leaning doors** &nbsp;→&nbsp; **A bike comes apart** &nbsp;→&nbsp; **Rider reels** &nbsp;→&nbsp; **Buy or sell** &nbsp;→&nbsp; **The last ride**
 
 <table>
 <tr>
-<td align="center" width="16%"><h3>5</h3>bikes</td>
-<td align="center" width="16%"><h3>4</h3>finishes each</td>
-<td align="center" width="16%"><h3>3</h3>lighting looks</td>
-<td align="center" width="16%"><h3>80 m</h3>of gallery to walk</td>
-<td align="center" width="16%"><h3>600</h3>film pictures</td>
-<td align="center" width="16%"><h3>21</h3>screen sizes checked</td>
+<td align="center" width="280"><h2>5</h2>bikes</td>
+<td align="center" width="280"><h2>4</h2>finishes for each</td>
+<td align="center" width="280"><h2>3</h2>lighting looks</td>
+</tr>
+<tr>
+<td align="center"><h2>80 m</h2>of gallery to walk</td>
+<td align="center"><h2>600</h2>film pictures</td>
+<td align="center"><h2>21</h2>screen sizes checked</td>
 </tr>
 </table>
+
+</div>
 
 ---
 
@@ -76,18 +72,15 @@ Five bikes ride in with their headlights on, brake, dip their noses and park on 
 
 **They are photos, not 3D models.** Each one has a second picture that stores the depth and direction of its surface, so it can be lit, cast a shadow and show its depth when the camera moves. All five together weigh about 1 MB.
 
-<sub>Build it: [prompt 9](prompts.md#9-bike-cut-outs), [prompt 10](prompts.md#10-showroom-and-line-up) · How it works: [pseudocode 9](pseudocode.md#9-bikes-a-flat-photo-with-depth), [10](pseudocode.md#10-bikes-how-they-ride-in)</sub>
+<sub>Build it: [prompt 9](prompts.md#9-bike-cut-outs), [10](prompts.md#10-showroom-and-line-up) · How it works: [pseudocode 9](pseudocode.md#9-bikes-a-flat-photo-with-depth), [10](pseudocode.md#10-bikes-how-they-ride-in)</sub>
 
 <br>
 
 ### 3. Make it yours
 
-<table>
-<tr>
-<td width="50%"><img src="screenshots/04-configurator-350-exc-f.png" alt="The 350 EXC-F in front of a huge orange 350"></td>
-<td width="50%"><img src="screenshots/05-configurator-1390-super-duke-r.png" alt="The 1390 Super Duke R in Studio light"></td>
-</tr>
-</table>
+<img src="screenshots/04-configurator-350-exc-f.png" alt="The 350 EXC-F in front of a huge orange 350" width="100%">
+
+<img src="screenshots/05-configurator-1390-super-duke-r.png" alt="The 1390 Super Duke R in Studio light" width="100%">
 
 The same scene turns into a configurator, and a giant number rises out of the floor behind the bike.
 
